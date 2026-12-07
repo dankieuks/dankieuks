@@ -1,0 +1,112 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 280" width="840" height="280">
+  <defs>
+    <radialGradient id="vig" cx="50%" cy="50%" r="70%">
+      <stop offset="55%" stop-color="#000" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#000" stop-opacity=".75"/>
+    </radialGradient>
+    <linearGradient id="beam" x1="0" y1="1" x2="0" y2="0">
+      <stop offset="0" stop-color="#3AA0F7" stop-opacity=".55"/>
+      <stop offset="1" stop-color="#3AA0F7" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="shine" x1="0" x2="1">
+      <stop offset="0" stop-color="#fff" stop-opacity="0"/>
+      <stop offset=".5" stop-color="#fff" stop-opacity=".95"/>
+      <stop offset="1" stop-color="#fff" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#cfe8ff"/>
+      <stop offset=".55" stop-color="#3AA0F7"/>
+      <stop offset="1" stop-color="#1f5f99"/>
+    </linearGradient>
+    <clipPath id="titleClip">
+      <text x="420" y="150" text-anchor="middle" font-size="64" font-weight="900" letter-spacing="6" font-family="Impact, 'Arial Black', sans-serif">DAVID STUDIOS</text>
+    </clipPath>
+    <pattern id="holes" width="28" height="18" patternUnits="userSpaceOnUse">
+      <rect x="8" y="4" width="12" height="10" rx="2" fill="#0d1117"/>
+    </pattern>
+  </defs>
+
+  <style>
+    text { font-family: "Courier New", ui-monospace, monospace; }
+    .countdown { animation: showCount 8s steps(1) infinite; }
+    .title     { animation: showTitle 8s infinite; }
+    .n3 { animation: n3 8s steps(1) infinite; }
+    .n2 { animation: n2 8s steps(1) infinite; }
+    .n1 { animation: n1 8s steps(1) infinite; }
+    .sweep { animation: sweep 1s linear infinite; }
+    .strip { animation: strip .5s linear infinite; }
+    .beamL { transform-box: fill-box; transform-origin: 50% 100%; animation: swingL 4s ease-in-out infinite alternate; }
+    .beamR { transform-box: fill-box; transform-origin: 50% 100%; animation: swingR 4s ease-in-out infinite alternate; }
+    .zoom  { transform-box: fill-box; transform-origin: center; animation: zoom 8s cubic-bezier(.2,.9,.3,1.2) infinite; }
+    .glint { animation: glint 8s ease-in-out infinite; }
+    .sub   { animation: sub 8s infinite; }
+    .grain { animation: flicker .15s steps(1) infinite; }
+    .scratch1 { animation: scratch 1.3s steps(1) infinite; }
+    .scratch2 { animation: scratch 2.1s steps(1) infinite reverse; }
+
+    @keyframes showCount { 0% { opacity: 1 } 37.5%, 100% { opacity: 0 } }
+    @keyframes showTitle { 0%, 37.4% { opacity: 0 } 40% { opacity: 1 } 95% { opacity: 1 } 100% { opacity: 0 } }
+    @keyframes n3 { 0% { opacity: 1 } 12.5%, 100% { opacity: 0 } }
+    @keyframes n2 { 0% { opacity: 0 } 12.5% { opacity: 1 } 25%, 100% { opacity: 0 } }
+    @keyframes n1 { 0% { opacity: 0 } 25% { opacity: 1 } 37.5%, 100% { opacity: 0 } }
+    @keyframes sweep { from { stroke-dasharray: 0 283 } to { stroke-dasharray: 283 283 } }
+    @keyframes strip { from { transform: translateX(0) } to { transform: translateX(-28px) } }
+    @keyframes swingL { from { transform: rotate(-28deg) } to { transform: rotate(8deg) } }
+    @keyframes swingR { from { transform: rotate(28deg) } to { transform: rotate(-8deg) } }
+    @keyframes zoom  { 0%, 37.5% { transform: scale(2.4); opacity: 0 } 45% { transform: scale(1); opacity: 1 } 100% { transform: scale(1.04) } }
+    @keyframes glint { 0%, 48% { transform: translateX(-360px) } 66%, 100% { transform: translateX(560px) } }
+    @keyframes sub   { 0%, 50% { opacity: 0; transform: translateY(8px) } 58%, 100% { opacity: 1; transform: translateY(0) } }
+    @keyframes flicker { 0% { opacity: .05 } 33% { opacity: .11 } 66% { opacity: .03 } }
+    @keyframes scratch { 0% { transform: translateX(0); opacity: .35 } 25% { transform: translateX(310px); opacity: 0 } 50% { transform: translateX(-140px); opacity: .25 } 75% { transform: translateX(520px); opacity: .1 } }
+  </style>
+
+  <rect width="840" height="280" rx="14" fill="#0b0f14"/>
+
+  <!-- ===== ACT 1: film-leader countdown ===== -->
+  <g class="countdown">
+    <line x1="420" y1="40" x2="420" y2="240" stroke="#8b949e" stroke-width="1.5"/>
+    <line x1="250" y1="140" x2="590" y2="140" stroke="#8b949e" stroke-width="1.5"/>
+    <circle cx="420" cy="140" r="45" fill="none" stroke="#3AA0F7" stroke-opacity=".35" stroke-width="90"
+            class="sweep" transform="rotate(-90 420 140)"/>
+    <circle cx="420" cy="140" r="90" fill="none" stroke="#c9d1d9" stroke-width="3"/>
+    <circle cx="420" cy="140" r="78" fill="none" stroke="#c9d1d9" stroke-width="2"/>
+    <g font-size="110" font-weight="700" fill="#ffffff" text-anchor="middle">
+      <text class="n3" x="420" y="178">3</text>
+      <text class="n2" x="420" y="178">2</text>
+      <text class="n1" x="420" y="178">1</text>
+    </g>
+    <text x="30" y="56" font-size="13" fill="#8b949e">REEL 01 · TAKE 404</text>
+    <text x="810" y="56" font-size="13" fill="#8b949e" text-anchor="end">DIR: DAVID</text>
+  </g>
+
+  <!-- ===== ACT 2: studio logo ===== -->
+  <g class="title">
+    <polygon class="beamL" points="190,250 120,0 260,0" fill="url(#beam)"/>
+    <polygon class="beamR" points="650,250 580,0 720,0" fill="url(#beam)"/>
+    <g class="zoom">
+      <text x="420" y="150" text-anchor="middle" font-size="64" font-weight="900" letter-spacing="6"
+            font-family="Impact, 'Arial Black', sans-serif" fill="url(#gold)" stroke="#0d1117" stroke-width="1">DAVID STUDIOS</text>
+      <g clip-path="url(#titleClip)">
+        <rect class="glint" x="0" y="80" width="140" height="90" fill="url(#shine)" transform="skewX(-20)"/>
+      </g>
+    </g>
+    <g class="sub">
+      <text x="420" y="192" text-anchor="middle" font-size="17" fill="#c9d1d9" letter-spacing="3">~ AN ANH DÂN VER2 PRODUCTION ~</text>
+      <text x="420" y="218" text-anchor="middle" font-size="12" fill="#8b949e" letter-spacing="2">no bugs were harmed in the making of this profile</text>
+    </g>
+  </g>
+
+  <!-- ===== film effects on top ===== -->
+  <rect class="grain" width="840" height="280" fill="#ffffff"/>
+  <rect class="scratch1" x="180" y="20" width="1.5" height="240" fill="#ffffff"/>
+  <rect class="scratch2" x="300" y="20" width="1" height="240" fill="#ffffff"/>
+  <rect width="840" height="280" fill="url(#vig)"/>
+
+  <!-- film strip edges -->
+  <rect x="0" y="0" width="840" height="20" fill="#000"/>
+  <rect x="0" y="260" width="840" height="20" fill="#000"/>
+  <g class="strip">
+    <rect x="0" y="1" width="880" height="18" fill="url(#holes)" opacity=".9"/>
+    <rect x="0" y="261" width="880" height="18" fill="url(#holes)" opacity=".9"/>
+  </g>
+</svg>
