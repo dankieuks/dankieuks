@@ -1,7 +1,4 @@
 <!-- 🎬 SCENE 1: COUNTDOWN + STUDIO LOGO -->
-<p align="center">
-  <img src="./intro.svg" width="100%" alt="Studio intro" />
-</p>
 
 <!-- 🎬 SCENE 2: THE TRAILER -->
 <p align="center">
